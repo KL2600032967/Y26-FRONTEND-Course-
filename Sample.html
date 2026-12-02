@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC Engineering College</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            display:flex;
+            flex-direction:column;
+            height:100vh;
+            padding:5px;
+            gap:5px;
+        }
+
+        .header{
+            height:25%;
+            background:#d6deee;
+            text-align:center;
+            padding:10px;
+            border-radius:5px;
+        }
+
+        .header h2{
+            margin-bottom:8px;
+        }
+
+        .content{
+            flex:1;
+            display:flex;
+            gap:5px;
+        }
+
+        .left{
+            width:30%;
+            background:#ead8b8;
+            padding:10px;
+            border-radius:5px;
+        }
+
+        .right{
+            width:70%;
+            background:#d2e6d0;
+            padding:10px;
+            border-radius:5px;
+        }
+
+        .footer{
+            height:10%;
+            background:#ddd5e7;
+            text-align:center;
+            padding:10px;
+            border-radius:5px;
+        }
+
+        ul{
+            list-style:none;
+            line-height:2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>HOME | ABOUT | COURSES | ADMISSIONS | CONTACT</h2>
+        <p>Navigation – 10%</p>
+    </div>
+
+    <div class="content">
+        <div class="left">
+            <h2>Departments</h2>
+            <ul>
+                <li>CSE</li>
+                <li>ECE</li>
+                <li>EEE</li>
+                <li>Mechanical</li>
+            </ul>
+            <p>Left – 30%</p>
+        </div>
+
+        <div class="right">
+            <h2>College Information</h2>
+            <p>Welcome to ABC Engineering College</p>
+            <p>Latest announcements</p>
+            <p>Upcoming events and activities</p>
+            <p>Right – 70%</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h2>© 2026 ABC Engineering College</h2>
+        <p>Footer – 10%</p>
+    </div>
+
+</body>
+</html>
